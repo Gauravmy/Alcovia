@@ -1,0 +1,20 @@
+# runtime state (recreated from data/ on start)
+state/
+
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# local / secrets / editors
+.env
+.env.*
+*.tmp
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

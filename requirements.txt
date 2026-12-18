@@ -1,0 +1,4 @@
+flask>=3.0,<4
+# Production WSGI server (Linux hosts). It does not run on Windows; use `python -m app` there.
+gunicorn>=23; sys_platform != "win32"
+pytest>=8
